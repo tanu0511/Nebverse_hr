@@ -35,123 +35,6 @@ export const summaryPageTopMenu = {
 };
 
 export const dashboardPagesMenu = {
-	superadmin: {
-		id: 'superadmin',
-		text: 'Superadmin',
-		path: '/superadmin',
-		icon: 'DashboardCustomize',
-		subMenu: {
-			superdashboard: {
-				id: 'superdashboard',
-				text: 'Dashboard',
-				path: '/superadmin/dashboard',
-				icon:'Dashboard',
-			},
-			packages: {
-				id: 'packages',
-				text: 'Packages',
-				path: '/superadmin/packages',
-				icon:'BusinessCenter',
-			},
-			company: {
-				id: 'companies',
-				text: 'Companies',
-				path: '/superadmin/companies',
-				icon:'Apartment'
-			},
-			billigs: {
-				id: 'billigs',
-				text: 'Billings',
-				path: '/superadmin/billings',
-				icon:'Payments'
-			},
-			faq: {
-				id: 'faq',
-				text: 'Admin FAQ',
-				path: '/superadmin/faq',
-				icon:'ContentCopy'
-			},
-			superadmin:{
-                   id: 'superadmin',
-				   text: 'Super Admin',
-				   path: '/superadmin/super-admin',
-				   icon:'AdminPanelSettings'
-			},
-			offlineReq: {
-				id: 'offlineReq',
-				text: 'Offline Request',
-				path: '/superadmin/offline-request',
-				icon:'OfflineShare'
-			},
-			supportTicket: {
-				id: 'supportTicket',
-				text: 'Support Ticket',
-				path: '/superadmin/support-ticket',
-				icon:'SupportAgent'
-			},
-			frontendsetting: {
-				id: 'frontendsetting',
-				text: 'Frontend Setting',
-				path: '/superadmin/frontend-setting',
-				icon:'SettingsApplications'
-			},
-            affilateManagment:{
-				id: 'affilateManagment',	
-				text: 'Affiliate Management',
-				path: '/superadmin/affiliate-management',
-				icon:'Groups'
-			},
-			setting:{
-				id: 'setting',
-				text: 'Settings',
-				path: '/superadmin/setting',
-				icon:'Settings'
-			}
-		},
-	},
-	dashboard: {
-		id: 'dashboard',
-		text: 'Dashboard',
-		path: '/',
-		icon: 'Dashboard',
-		// subMenu: {
-		// 	// privatedashboard: {
-		// 	// 	id: 'privatedashboard',
-		// 	// 	text: 'Private Dashboard',
-		// 	// 	path: '/private-dashboard',
-		// 	// },
-		// 	advanceddashboard: {
-		// 		id: 'advanceddashboard',
-		// 		text: 'Advanced Dashboard',
-		// 		path: '/',
-		// 	},
-		// },
-	},
-	leads: {
-		id: 'leads',
-		text: 'Leads',
-		path: '/leads',
-		icon: 'FolderShared',
-		subMenu: {
-			leadContact: {
-				id: 'leadContact',
-				text: 'Lead Contact',
-				path: '/leads/lead-contact',
-			},
-			deals: {
-				id: 'deals',
-				text: 'Deals',
-				path: '/leads/deals',
-			},
-		
-		},
-	},
-	Client:{
-		id:'client',
-		text:'Client',
-		icon: 'Business',
-	    path:'/client'
-	},
 	hr: {
 		id: 'hr',
 		text: 'HR',
@@ -200,302 +83,6 @@ export const dashboardPagesMenu = {
 			},
 		},
 	},
-	Finance: {
-		id: 'Finance',
-		text: 'Finance',
-		path: 'Finance-dashboard',
-		icon: 'AttachMoney',
-		subMenu: {
-			Proposal: {
-				id: 'Proposal',
-				text: 'Proposal',
-				path: 'Finance/Proposal',
-			},
-			Estimates: {
-				id: 'Estimates',
-				text: 'Estimates',
-				path: 'Finance/Estimates',
-			},
-			Invoices: {
-				id: 'Invoices',
-				text: 'Invoices',
-				path: 'Finance/Invoices',
-			},
-			Payments: {
-				id: 'Payments',
-				text: 'Payments',
-				path: 'Finance/Payments',
-			},
-			CreditNote: {
-				id: 'CreditNote',
-				text: 'Credit Note',
-				path: 'Finance/CreditNote',
-			},
-			Expenses: {
-				id: 'Expenses',
-				text: 'Expenses',
-				path: 'Finance/Expenses',
-			},
-			BankAccount: {
-				id: 'BankAccount',
-				text: 'Bank Account',
-				path: 'Finance/BankAccount',
-			},
-			EInvoice: {
-				id: 'EInvoice',
-				text: 'E-Invoice',
-				path: 'Finance/EInvoice',
-			},
-		},
-	},
-	Noticeboard: {
-		id: 'Noticeboard',
-		text: 'Noticeboard',
-		path: 'NoticeBoard/NoticeBoard',
-		icon: 'CalendarToday',
-	},
-	KnowledgeBase:{
-		id: 'KnowledgeBase',
-		text: 'Knowledge Base',
-	    icon:'Bookmarks',
-		path: 'KnowledgeBase/KnowledgeBase',
-	},
-	message: {
-		id: 'message',
-		text: 'Message',
-		path: '/message',
-		icon: 'Message',
-		subMenu: null,
-	},
-	Assets: {
-       id: 'assets',
-	   text: 'Assets',
-	   icon:'Computer',
-	   path:'/assets'
-	   
-	},
-	
-	Payroll: {
-		id: 'Payroll',
-		text: 'Payroll',
-		path: 'payroll-dashboard',
-		icon: 'Payment',
-		subMenu: {
-			Payroll: {
-				id: 'Payroll',
-				text: 'Payroll',
-				path: 'payroll/Payroll',
-			},
-			EmployeeSalary: {
-				id: 'EmployeeSalary',
-				text: 'Employee Salary',
-				path: 'payroll/employeeSalary',
-			},
-			PayrollExpenses: {
-				id: 'PayrollExpenses',
-				text: 'Payroll Expenses',
-				path: 'payroll/PayrollExpenses',
-			},
-			OvertimeRequest: {
-				id: 'OvertimeRequest',
-				text: 'Overtime Request',
-				path: 'payroll/overtimeRequest',
-			},
-			Reports: {
-				id: 'Reports',
-				text: 'Reports',
-				path: 'payroll/reports',
-			},
-		},
-	},
-	Work: {
-		id: 'Work',
-		text: 'Work',
-		path: 'work',
-		icon: 'Work',
-		subMenu: {
-			Task: {
-				id: 'Task',
-				text: 'Task',
-				path: 'work/task',
-			},
-			Project: {
-				id: 'Project',
-				text: 'project',
-				path: 'work/project',
-			},
-			Contract: {
-				id: 'Contract',
-				text: 'Contract',
-				path: 'work/contract',
-			},
-			Timesheet: {
-				id: 'Timesheet',
-				text: 'Timesheet',
-				path: 'work/timesheet',
-			},
-			ProjectRoadmap: {
-				id: 'Project-Roadmap',
-				text: 'Project Roadmap',
-				path: 'work/Project-Roadmap',
-			},
-		},
-	},
-	Letter:{
-         id:'letter',
-		 text:'Letter',
-		 path:'letter',
-		 icon:'LocalPostOffice',
-		 subMenu:{
-			Generate:{
-				id:'Generate',
-				text:'Generate',
-				path:'letter/generate'
-
-			},
-			Template:{
-				id:'Template',
-				text: 'Template',
-				path:'letter/template'
-			}
-		 }
-	},
-	Recruit:{
-       id:'recruit',
-	   text:'Recruit',
-	   path:'recruit',
-	   icon:'AssignmentInd',
-	   subMenu:{
-		Dashboard:{
-			id:'Dashboard',
-			text:'Dashboard',
-			path:'recruit/dashboard'
-		},
-	   
-	   Jobs:{
-		id:'Jobs',
-		text:'Jobs',
-		path:'recruit/jobs'
-	   },
-	   JobApplication:{
-		id:'JobApplication',
-		text:'Job Application',
-		path: 'recruit/job-application'
-	   },
-	   InterviewSchedule:{
-		id:'InterviewSchedule',
-		text:'Interview Schedule',
-		path:'recruit/interview-schedule'
-	   },
-	   OfferLetters:{
-		id:'OfferLetters',
-		text:'Offer Letters',
-		path:'recruit/offerletters'
-	   },
-	   Skills:{
-		id:'Skills',
-		text:'Skills',
-		path:'recruit/skills'
-	   },
-	   CandidateDatabase:{
-		id:'CandidateDatabase',
-		text:'Candidate Database',
-		path:'recruit/candidate-database'
-	   },
-	   Reports:{
-		id:'Reports',
-		text:'Reports',
-		path:'recruit/reports'
-	   },
-	   CareerSite:{
-		id:'CareerSite',
-		text:'Career Site',
-		path: 'recruit/career-site'
-	   }
-	   },
-	},
-	Purchase: {
-		id: 'Purchase',
-		text: 'Purchase',
-		path: 'purchase',
-		icon: 'ShoppingCart',
-		subMenu: {
-			Vendor: {
-				id: 'Vendor',
-				text: 'Vendor',
-				path: 'purchase/vendor',
-			},
-			Products: {
-				id: 'Products',
-				text: 'Products',
-				path: 'purchase/products',
-			},
-			Purchase_Order: {
-				id: 'Purchase_Order',
-				text: 'Purchase Order',
-				path: 'purchase/purchase-order',
-			},
-			Bills: {
-				id: 'Bills',
-				text: 'Bills',
-				path: 'purchase/bills',
-			},
-			Vendor_Payments: {
-				id: 'Vendor_Payments',
-				text: 'Vendor Payments',
-				path: 'purchase/vendor-payments',
-			},
-			Vendor_Credits: {
-				id: 'Vendor_Credits',
-				text: 'Vendor Credits',
-				path: 'purchase/vendor-credits',
-			},
-			Inventory: {
-				id: 'Inventory',
-				text: 'Inventory',
-				path: 'purchase/inventory',
-			},
-			Reports: {
-				id: 'Reports',
-				text: 'Reports',
-				path: 'purchase/reports',
-			},
-		},
-	},
-	Ticket:{
-     		id: 'ticket',
-		text: 'Ticket',
-		path: 'ticket',
-		icon:'HeadsetMic'
-	},
-	
-	Order: {
-		id: 'order',
-		text: 'Order',
-		path: '/order',
-		icon: 'ShoppingBag',
-		subMenu: null,
-	},
-	QrCode:{
-      id:'qrCode',
-	  text:'QR Code',
-	  path:'/qr-code',
-	  icon:'QrCode',
-	  subMenu:null
-	},
-	Event:{
-		id:'event',
-		text:'Event',
-		path:'/event',
-		icon:'EventNote',
-		subMenu:null,
-	},
-	Settings:{
-		id: 'settings',
-		text: 'Settings',
-		path: '/settings',
-	}
-	
 };
 
 export const demoPagesMenu = {
@@ -679,7 +266,12 @@ export const demoPagesMenu = {
 		path: 'sales',
 		icon: 'Store',
 		subMenu: {
-			dashboard: dashboardPagesMenu.dashboard,
+			dashboard: {
+				id: 'dashboard',
+				text: 'Sales Dashboard',
+				path: 'sales/dashboard',
+				icon: 'Storefront',
+			},
 			salesList: {
 				id: 'products',
 				text: 'Sales List',
@@ -826,24 +418,28 @@ export const demoPagesMenu = {
 		id: 'auth',
 		text: 'Auth Pages',
 		icon: 'Extension',
+		hide: true,
 	},
 	login: {
 		id: 'login',
 		text: 'Login',
 		path: 'auth-pages/login',
 		icon: 'Login',
+		hide: true,
 	},
 	signUp: {
 		id: 'signUp',
 		text: 'Sign Up',
 		path: 'auth-pages/sign-up',
 		icon: 'PersonAdd',
+		hide: true,
 	},
 	page404: {
 		id: 'Page404',
 		text: '404 Page',
 		path: 'auth-pages/404',
 		icon: 'ReportGmailerrorred',
+		hide: true,
 	},
 };
 
@@ -851,18 +447,21 @@ export const pageLayoutTypesPagesMenu = {
 	layoutTypes: {
 		id: 'layoutTypes',
 		text: 'Page Layout Types',
+		hide: true,
 	},
 	blank: {
 		id: 'blank',
 		text: 'Blank',
 		path: 'page-layouts/blank',
 		icon: 'check_box_outline_blank ',
+		hide: true,
 	},
 	pageLayout: {
 		id: 'pageLayout',
 		text: 'Page Layout',
 		path: 'page-layouts',
 		icon: 'BackupTable',
+		hide: true,
 		subMenu: {
 			headerAndSubheader: {
 				id: 'headerAndSubheader',
@@ -895,6 +494,7 @@ export const pageLayoutTypesPagesMenu = {
 		text: 'Aside Types',
 		path: 'aside-types',
 		icon: 'Vertical Split',
+		hide: true,
 		subMenu: {
 			defaultAside: {
 				id: 'defaultAside',

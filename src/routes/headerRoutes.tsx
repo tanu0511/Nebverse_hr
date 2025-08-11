@@ -4,7 +4,7 @@ import {
 	componentPagesMenu,
 	dashboardPagesMenu,
 	demoPagesMenu,
-	gettingStartedPagesMenu,
+	// gettingStartedPagesMenu,
 	pageLayoutTypesPagesMenu,
 } from '../menu';
 
@@ -21,7 +21,7 @@ import ContentHeader from '../pages/_layout/_headers/ContentHeader';
 import UtilitiesHeader from '../pages/_layout/_headers/UtilitiesHeader';
 import IconHeader from '../pages/_layout/_headers/IconHeader';
 import DefaultHeader from '../pages/_layout/_headers/DefaultHeader';
-import DocumentationHeader from '../pages/_layout/_headers/DocumentationHeader';
+// import DocumentationHeader from '../pages/_layout/_headers/DocumentationHeader';
 
 const headers: RouteProps[] = [
 	{ path: pageLayoutTypesPagesMenu.pageLayout.subMenu.onlySubheader.path, element: null },
@@ -32,7 +32,7 @@ const headers: RouteProps[] = [
 	{ path: demoPagesMenu.signUp.path, element: null },
 	{ path: demoPagesMenu.page404.path, element: null },
 	{ path: demoPagesMenu.knowledge.subMenu.grid.path, element: null },
-	{ path: dashboardPagesMenu.dashboard.path, element: <DashboardHeader /> },
+	{ path: dashboardPagesMenu.hr.path, element: <DashboardHeader /> },
 	{
 		path: demoPagesMenu.projectManagement.subMenu.list.path,
 		element: <DashboardHeader />,
@@ -166,14 +166,14 @@ const headers: RouteProps[] = [
 		path: `${componentPagesMenu.icons.path}/*`,
 		element: <IconHeader />,
 	},
-	{
-		path: `${gettingStartedPagesMenu.gettingStarted.path}/*`,
-		element: <DocumentationHeader />,
-	},
-	{
-		path: `${gettingStartedPagesMenu.routes.path}/*`,
-		element: <DocumentationHeader />,
-	},
+	// {
+	// 	path: `${gettingStartedPagesMenu.gettingStarted.path}/*`,
+	// 	element: <DocumentationHeader />,
+	// },
+	// {
+	// 	path: `${gettingStartedPagesMenu.routes.path}/*`,
+	// 	element: <DocumentationHeader />,
+	// },
 	{
 		path: `*`,
 		element: <DefaultHeader />,
@@ -181,3 +181,4 @@ const headers: RouteProps[] = [
 ];
 
 export default headers;
+

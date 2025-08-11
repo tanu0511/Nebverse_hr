@@ -7,7 +7,6 @@ import User from '../../../layout/User/User';
 import {
 	componentPagesMenu,
 	dashboardPagesMenu,
-	demoPagesMenu,
 	gettingStartedPagesMenu,
 	pageLayoutTypesPagesMenu,
 } from '../../../menu';
@@ -15,7 +14,7 @@ import ThemeContext from '../../../contexts/themeContext';
 import Card, { CardBody } from '../../../components/bootstrap/Card';
 import Hand from '../../../assets/img/hand.png';
 import HandWebp from '../../../assets/img/hand.webp';
-import Icon from '../../../components/icon/Icon';
+// import Icon from '../../../components/icon/Icon';
 import Button from '../../../components/bootstrap/Button';
 import useDarkMode from '../../../hooks/useDarkMode';
 import Aside, { AsideBody, AsideFoot, AsideHead } from '../../../layout/Aside/Aside';
@@ -41,7 +40,7 @@ const DefaultAside = () => {
 					<>
 						<Navigation menu={dashboardPagesMenu} id='aside-dashboard' />
 						<NavigationLine />
-						<Navigation menu={demoPagesMenu} id='aside-demo-pages' />
+						{/* <Navigation menu={demoPagesMenu} id='aside-demo-pages' /> */}
 						<NavigationLine />
 						<Navigation menu={pageLayoutTypesPagesMenu} id='aside-menu' />
 					</>
@@ -84,7 +83,7 @@ const DefaultAside = () => {
 			<AsideFoot>
 				<nav aria-label='aside-bottom-menu'>
 					<div className='navigation'>
-						<div
+						{/* <div
 							role='presentation'
 							className='navigation-item cursor-pointer'
 							onClick={() => {
@@ -114,7 +113,7 @@ const DefaultAside = () => {
 									/>
 								</span>
 							</span>
-						</div>
+						</div> */}
 					</div>
 				</nav>
 				<User />
